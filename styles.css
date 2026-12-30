@@ -103,3 +103,21 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
  .menu.open{display:flex}.vp{aspect-ratio:4/5}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* website scope and service offer */
+.eyebrow{font-size:.76rem;letter-spacing:.16em;font-weight:600;color:var(--lime);margin-bottom:18px}
+.scope-intro{display:flex;justify-content:space-between;gap:24px;align-items:center;margin:44px 0 24px;color:#cfccc2}
+.scope-intro p{max-width:46em}
+.scope-note{white-space:nowrap;border:1px solid var(--line);border-radius:99px;padding:8px 14px;color:var(--lime);font-size:.82rem}
+.scope-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.scope-card{min-height:210px;padding:28px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.scope-no{font-size:.78rem;letter-spacing:.12em;color:var(--lime)}
+.scope-card h3{font-size:1.65rem}
+.scope-card p{color:#b9bbb3;font-size:.97rem;max-width:30em}
+.extras{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;padding:42px 0;border-bottom:1px solid var(--line)}
+.extras h3{font-size:2.2rem;margin-bottom:10px}
+.extras ul{columns:2;padding-left:1.2em;color:#d7d4ca;display:grid;gap:10px}
+.scope-foot{display:flex;justify-content:space-between;align-items:center;gap:24px;padding-top:30px}
+.scope-foot p{max-width:54em;color:#d7d4ca}
+@media(max-width:900px){.scope-grid{grid-template-columns:repeat(2,1fr)}.scope-intro,.scope-foot{align-items:flex-start;flex-direction:column}.extras{grid-template-columns:1fr}.extras ul{columns:1}}
+@media(max-width:560px){.scope-grid{grid-template-columns:1fr}.scope-card{min-height:0;padding:24px}.scope-note{white-space:normal}}
