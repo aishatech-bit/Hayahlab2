@@ -43,8 +43,7 @@
   const status = document.getElementById("status");
   const show = (cls, html) => { status.className = "status show " + cls; status.innerHTML = html; status.focus(); };
   const rules = { name: (v) => !v.trim() && "Please enter your name.", email: (v) => !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) && "Enter a valid email address.",
-    type: (v) => !v && "Choose the closest project type.", message: (v) => v.trim().length < 20 && "Add a few more details (at least 20 characters).",
-    budget: (v) => !v && "Pick a range, or “Not sure yet”.", timeline: (v) => !v && "Choose a timeline." };
+    type: (v) => !v && "Choose the closest project type.", message: (v) => v.trim().length < 20 && "Add a few more details (at least 20 characters)." };
   form.addEventListener("submit", async (e) => {
     e.preventDefault(); status.className = "status"; let bad = null;
     Object.keys(rules).forEach((k) => {

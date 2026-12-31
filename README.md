@@ -1,4 +1,4 @@
-# HayahLab website
+# Hayah Labs website
 
 Static site (HTML/CSS/JS) plus one Vercel serverless function for the inquiry form. No build step.
 
@@ -7,7 +7,7 @@ Static site (HTML/CSS/JS) plus one Vercel serverless function for the inquiry fo
 
 ## Configure
 1. `site-config.js`: add your email, confirm WhatsApp, set your domain.
-2. Search/replace `hayahlab.com` in `index.html`, `work/ashgrove.html`, `sitemap.xml`, `robots.txt`.
+2. Search/replace `hayahlab2.vercel.app` in `index.html`, `work/ashgrove.html`, `sitemap.xml`, `robots.txt`.
 3. Form: create a free Resend account, verify your domain, then set `RESEND_API_KEY`, `INQUIRY_TO_EMAIL`, `INQUIRY_FROM_EMAIL` in Vercel > Settings > Environment Variables (see `.env.example`). Until set, the form says it isn't connected and points visitors to WhatsApp.
 
 ## Deploy
